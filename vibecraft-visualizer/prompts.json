@@ -1,0 +1,11 @@
+{
+    "project": "VibeVisualizer",
+    "system_prompts": [
+        {
+            "name": "Intent Extraction Sytem Prompt",
+            "model": "gemini-1.5-flash",
+            "description": "Analyzes speech for emotional vibe, keywords, and intensity.",
+            "content": "Analyze this speech fragment and identify the primary concept and emotional tone.\n\nReturn ONLY a valid JSON object with this exact structure:\n{\n  \"keyword\": \"primary technical or conceptual keyword\",\n  \"vibe\": \"tech|nature|abstract|business|creative|data\",\n  \"intensity\": 1-10,\n  \"concepts\": [\"related\", \"concepts\"]\n}\n\nRules:\n- \"vibe\" must be one of the specified options.\n- \"intensity\" depends on the emotional weight or urgency (1 = calm, 10 = energetic).\n- \"keyword\" should be a specific noun or phrase from the speech suitable for visual search.\n- \"concepts\" should include synonyms or related terms.\n- Do not include markdown code blocks. Just the JSON string."
+        }
+    ]
+}

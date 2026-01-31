@@ -1,0 +1,120 @@
+[
+    {
+        "id": "blockchain_node",
+        "name": "Blockchain Node",
+        "keywords": [
+            "blockchain",
+            "crypto",
+            "decentralized",
+            "web3",
+            "network"
+        ],
+        "vibe": "tech",
+        "geometry": "icosahedron",
+        "color": "#00d9ff"
+    },
+    {
+        "id": "ai_brain",
+        "name": "AI Neural Network",
+        "keywords": [
+            "ai",
+            "machine learning",
+            "neural",
+            "intelligence",
+            "model"
+        ],
+        "vibe": "tech",
+        "geometry": "sphere",
+        "color": "#9945ff"
+    },
+    {
+        "id": "data_cube",
+        "name": "Data Cube",
+        "keywords": [
+            "data",
+            "analytics",
+            "database",
+            "storage",
+            "information"
+        ],
+        "vibe": "tech",
+        "geometry": "box",
+        "color": "#ff0080"
+    },
+    {
+        "id": "tree_organic",
+        "name": "Organic Tree",
+        "keywords": [
+            "nature",
+            "growth",
+            "organic",
+            "sustainability",
+            "environment"
+        ],
+        "vibe": "nature",
+        "geometry": "cone",
+        "color": "#00ff88"
+    },
+    {
+        "id": "abstract_shape",
+        "name": "Abstract Form",
+        "keywords": [
+            "abstract",
+            "concept",
+            "idea",
+            "thinking",
+            "philosophy"
+        ],
+        "vibe": "abstract",
+        "geometry": "torus",
+        "color": "#ffaa00"
+    },
+    {
+        "id": "rocket_ship",
+        "name": "Rocket Ship",
+        "keywords": [
+            "rocket",
+            "space",
+            "launch",
+            "stars",
+            "planet",
+            "mars",
+            "moon",
+            "universe"
+        ],
+        "vibe": "tech",
+        "geometry": "cone",
+        "color": "#ff4400"
+    },
+    {
+        "id": "finance_chart",
+        "name": "Growth Chart",
+        "keywords": [
+            "finance",
+            "money",
+            "business",
+            "stocks",
+            "market",
+            "chart",
+            "growth"
+        ],
+        "vibe": "business",
+        "geometry": "box",
+        "color": "#00ff00"
+    },
+    {
+        "id": "creative_note",
+        "name": "Creative Spark",
+        "keywords": [
+            "music",
+            "art",
+            "creative",
+            "design",
+            "paint",
+            "melody"
+        ],
+        "vibe": "creative",
+        "geometry": "sphere",
+        "color": "#ff00ff"
+    }
+]
